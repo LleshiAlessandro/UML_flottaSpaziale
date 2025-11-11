@@ -195,7 +195,7 @@
 											"top": 180,
 											"width": 229.7060546875,
 											"height": 13,
-											"text": "«<<costruttore>>»+Flotta(nome: String)",
+											"text": "«costruttore»+Flotta(nome: String)",
 											"horizontalAlignment": 0
 										},
 										{
@@ -365,8 +365,8 @@
 											"visible": false,
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": 256,
-											"top": -256,
+											"left": 240,
+											"top": -320,
 											"height": 13
 										},
 										{
@@ -377,8 +377,8 @@
 											},
 											"font": "Arial;13;1",
 											"parentStyle": true,
-											"left": 677,
-											"top": 103,
+											"left": 669,
+											"top": 71,
 											"width": 325.0859375,
 											"height": 13,
 											"text": "Astronave"
@@ -392,8 +392,8 @@
 											"visible": false,
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": 256,
-											"top": -256,
+											"left": 240,
+											"top": -320,
 											"width": 73.67724609375,
 											"height": 13,
 											"text": "(from Model)"
@@ -407,16 +407,16 @@
 											"visible": false,
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": 256,
-											"top": -256,
+											"left": 240,
+											"top": -320,
 											"height": 13,
 											"horizontalAlignment": 1
 										}
 									],
 									"font": "Arial;13;0",
 									"parentStyle": true,
-									"left": 672,
-									"top": 96,
+									"left": 664,
+									"top": 64,
 									"width": 335.0859375,
 									"height": 25,
 									"stereotypeLabel": {
@@ -453,8 +453,8 @@
 											},
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": 677,
-											"top": 126,
+											"left": 669,
+											"top": 94,
 											"width": 325.0859375,
 											"height": 13,
 											"text": "-ArrayList equipaggio: MembroEquipaggio",
@@ -471,20 +471,38 @@
 											},
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": 677,
-											"top": 141,
+											"left": 669,
+											"top": 109,
 											"width": 325.0859375,
 											"height": 13,
 											"text": "-ArrayList moduli: Modulo",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "AAAAAAGactr6nctiMpo=",
+											"_parent": {
+												"$ref": "AAAAAAGaUyaamNuNoQA="
+											},
+											"model": {
+												"$ref": "AAAAAAGactr6hctfadE="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 669,
+											"top": 124,
+											"width": 325.0859375,
+											"height": 13,
+											"text": "+vita: int",
 											"horizontalAlignment": 0
 										}
 									],
 									"font": "Arial;13;0",
 									"parentStyle": true,
-									"left": 672,
-									"top": 121,
+									"left": 664,
+									"top": 89,
 									"width": 335.0859375,
-									"height": 38
+									"height": 53
 								},
 								{
 									"_type": "UMLOperationCompartmentView",
@@ -507,11 +525,11 @@
 											},
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": 677,
-											"top": 164,
+											"left": 669,
+											"top": 147,
 											"width": 325.0859375,
 											"height": 13,
-											"text": "«<<costruttore>>»+Astronave()",
+											"text": "«costruttore»+Astronave()",
 											"horizontalAlignment": 0
 										},
 										{
@@ -525,8 +543,8 @@
 											},
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": 677,
-											"top": 179,
+											"left": 669,
+											"top": 162,
 											"width": 325.0859375,
 											"height": 13,
 											"text": "+addMembro()",
@@ -543,11 +561,11 @@
 											},
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": 677,
-											"top": 194,
+											"left": 669,
+											"top": 177,
 											"width": 325.0859375,
 											"height": 13,
-											"text": "+remooveMembro()",
+											"text": "+removeMembro()",
 											"horizontalAlignment": 0
 										},
 										{
@@ -561,8 +579,8 @@
 											},
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": 677,
-											"top": 209,
+											"left": 669,
+											"top": 192,
 											"width": 325.0859375,
 											"height": 13,
 											"text": "+addModulo()",
@@ -579,11 +597,11 @@
 											},
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": 677,
-											"top": 224,
+											"left": 669,
+											"top": 207,
 											"width": 325.0859375,
 											"height": 13,
-											"text": "+remooveModulo()",
+											"text": "+removeModulo()",
 											"horizontalAlignment": 0
 										},
 										{
@@ -597,8 +615,8 @@
 											},
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": 677,
-											"top": 239,
+											"left": 669,
+											"top": 222,
 											"width": 325.0859375,
 											"height": 13,
 											"text": "+getNumEquipaggio()",
@@ -615,8 +633,8 @@
 											},
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": 677,
-											"top": 254,
+											"left": 669,
+											"top": 237,
 											"width": 325.0859375,
 											"height": 13,
 											"text": "+getModuli()",
@@ -633,8 +651,8 @@
 											},
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": 677,
-											"top": 269,
+											"left": 669,
+											"top": 252,
 											"width": 325.0859375,
 											"height": 13,
 											"text": "+getNumModuli()",
@@ -651,8 +669,8 @@
 											},
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": 677,
-											"top": 284,
+											"left": 669,
+											"top": 267,
 											"width": 325.0859375,
 											"height": 13,
 											"text": "+getEquipaggio()",
@@ -669,8 +687,8 @@
 											},
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": 677,
-											"top": 299,
+											"left": 669,
+											"top": 282,
 											"width": 325.0859375,
 											"height": 13,
 											"text": "+setModuli()",
@@ -687,20 +705,56 @@
 											},
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": 677,
-											"top": 314,
+											"left": 669,
+											"top": 297,
 											"width": 325.0859375,
 											"height": 13,
 											"text": "+setEquipaggio()",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAGactOdva0O7aQ=",
+											"_parent": {
+												"$ref": "AAAAAAGaUyaamNuOfDg="
+											},
+											"model": {
+												"$ref": "AAAAAAGactOdr60L5IU="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 669,
+											"top": 312,
+											"width": 325.0859375,
+											"height": 13,
+											"text": "+gestisciAsteroidi()",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAGactRDQ7FTzMg=",
+											"_parent": {
+												"$ref": "AAAAAAGaUyaamNuOfDg="
+											},
+											"model": {
+												"$ref": "AAAAAAGactRDN7FQ1PE="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 669,
+											"top": 327,
+											"width": 325.0859375,
+											"height": 13,
+											"text": "+gestisciRiparazioni()",
 											"horizontalAlignment": 0
 										}
 									],
 									"font": "Arial;13;0",
 									"parentStyle": true,
-									"left": 672,
-									"top": 159,
+									"left": 664,
+									"top": 142,
 									"width": 335.0859375,
-									"height": 173
+									"height": 203
 								},
 								{
 									"_type": "UMLReceptionCompartmentView",
@@ -714,9 +768,9 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": true,
-									"left": 128,
-									"top": -128,
-									"width": 10,
+									"left": 120,
+									"top": -160,
+									"width": 92.01806640625,
 									"height": 10
 								},
 								{
@@ -731,8 +785,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": true,
-									"left": 128,
-									"top": -128,
+									"left": 120,
+									"top": -160,
 									"width": 10,
 									"height": 10
 								}
@@ -740,10 +794,10 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"containerChangeable": true,
-							"left": 672,
-							"top": 96,
+							"left": 664,
+							"top": 64,
 							"width": 334.0859375,
-							"height": 266,
+							"height": 281,
 							"nameCompartment": {
 								"$ref": "AAAAAAGaUyaal9uID8E="
 							},
@@ -971,7 +1025,7 @@
 											"top": 602,
 											"width": 539.00830078125,
 											"height": 13,
-											"text": "«<<costruttore>>»+MembroEquipaggio(nome: String, ruolo: String, salute: int, stato: boolean)",
+											"text": "«costruttore»+MembroEquipaggio(nome: String, ruolo: String, salute: int, stato: boolean)",
 											"horizontalAlignment": 0
 										},
 										{
@@ -1191,6 +1245,42 @@
 											"height": 13,
 											"text": "+Operation8()",
 											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAGactPrZq6q3bw=",
+											"_parent": {
+												"$ref": "AAAAAAGaUybI59u4lmw="
+											},
+											"model": {
+												"$ref": "AAAAAAGactPrT66nEEc="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 517,
+											"top": 767,
+											"width": 539.00830078125,
+											"height": 13,
+											"text": "+gestisciAlieniABordo()",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAGactQXzq+DFqA=",
+											"_parent": {
+												"$ref": "AAAAAAGaUybI59u4lmw="
+											},
+											"model": {
+												"$ref": "AAAAAAGactQXv6+AjeY="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 517,
+											"top": 782,
+											"width": 539.00830078125,
+											"height": 13,
+											"text": "+gestisciCura()",
+											"horizontalAlignment": 0
 										}
 									],
 									"font": "Arial;13;0",
@@ -1198,7 +1288,7 @@
 									"left": 512,
 									"top": 597,
 									"width": 549.00830078125,
-									"height": 173
+									"height": 203
 								},
 								{
 									"_type": "UMLReceptionCompartmentView",
@@ -1301,7 +1391,7 @@
 											"parentStyle": true,
 											"left": 1149,
 											"top": 511,
-											"width": 241.2841796875,
+											"width": 345.3349609375,
 											"height": 13,
 											"text": "Modulo"
 										},
@@ -1339,7 +1429,7 @@
 									"parentStyle": true,
 									"left": 1144,
 									"top": 504,
-									"width": 251.2841796875,
+									"width": 355.3349609375,
 									"height": 25,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGaUycq0NvdYnI="
@@ -1377,9 +1467,9 @@
 											"parentStyle": true,
 											"left": 1149,
 											"top": 534,
-											"width": 241.2841796875,
+											"width": 345.3349609375,
 											"height": 13,
-											"text": "-statoIntegrita: String",
+											"text": "-nome: String",
 											"horizontalAlignment": 0
 										},
 										{
@@ -1395,9 +1485,9 @@
 											"parentStyle": true,
 											"left": 1149,
 											"top": 549,
-											"width": 241.2841796875,
+											"width": 345.3349609375,
 											"height": 13,
-											"text": "-stato: boolean",
+											"text": "-statoIntegrita: boolean",
 											"horizontalAlignment": 0
 										}
 									],
@@ -1405,7 +1495,7 @@
 									"parentStyle": true,
 									"left": 1144,
 									"top": 529,
-									"width": 251.2841796875,
+									"width": 355.3349609375,
 									"height": 38
 								},
 								{
@@ -1431,27 +1521,9 @@
 											"parentStyle": true,
 											"left": 1149,
 											"top": 572,
-											"width": 241.2841796875,
+											"width": 345.3349609375,
 											"height": 13,
-											"text": "«<<costruttore>>»+Modulo(statoIntegrita)",
-											"horizontalAlignment": 0
-										},
-										{
-											"_type": "UMLOperationView",
-											"_id": "AAAAAAGaWOUnMAku1+o=",
-											"_parent": {
-												"$ref": "AAAAAAGaUycq0Nviff4="
-											},
-											"model": {
-												"$ref": "AAAAAAGaWOUnIQkrZbc="
-											},
-											"font": "Arial;13;0",
-											"parentStyle": true,
-											"left": 1149,
-											"top": 587,
-											"width": 241.2841796875,
-											"height": 13,
-											"text": "+changeStato()",
+											"text": "«costruttore»+Modulo(nome: String, statoIntegrita: boolean)",
 											"horizontalAlignment": 0
 										},
 										{
@@ -1466,8 +1538,8 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 1149,
-											"top": 602,
-											"width": 241.2841796875,
+											"top": 587,
+											"width": 345.3349609375,
 											"height": 13,
 											"text": "+getStatoIntegrita()",
 											"horizontalAlignment": 0
@@ -1484,8 +1556,8 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 1149,
-											"top": 617,
-											"width": 241.2841796875,
+											"top": 602,
+											"width": 345.3349609375,
 											"height": 13,
 											"text": "+setStatoIntegrita()",
 											"horizontalAlignment": 0
@@ -1502,10 +1574,10 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 1149,
-											"top": 632,
-											"width": 241.2841796875,
+											"top": 617,
+											"width": 345.3349609375,
 											"height": 13,
-											"text": "+getStato()",
+											"text": "+getNome()",
 											"horizontalAlignment": 0
 										},
 										{
@@ -1520,10 +1592,10 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 1149,
-											"top": 647,
-											"width": 241.2841796875,
+											"top": 632,
+											"width": 345.3349609375,
 											"height": 13,
-											"text": "+setStato()",
+											"text": "+setNome()",
 											"horizontalAlignment": 0
 										}
 									],
@@ -1531,8 +1603,8 @@
 									"parentStyle": true,
 									"left": 1144,
 									"top": 567,
-									"width": 251.2841796875,
-									"height": 98
+									"width": 355.3349609375,
+									"height": 83
 								},
 								{
 									"_type": "UMLReceptionCompartmentView",
@@ -1574,7 +1646,7 @@
 							"containerChangeable": true,
 							"left": 1144,
 							"top": 504,
-							"width": 250.2841796875,
+							"width": 354.3349609375,
 							"height": 240,
 							"nameCompartment": {
 								"$ref": "AAAAAAGaUycq0Nvc81E="
@@ -1614,8 +1686,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 798,
-									"top": 425,
+									"left": 794,
+									"top": 416,
 									"height": 13,
 									"alpha": 1.5707963267948966,
 									"distance": 15,
@@ -1636,8 +1708,8 @@
 									"visible": null,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 783,
-									"top": 423,
+									"left": 779,
+									"top": 414,
 									"height": 13,
 									"alpha": 1.5707963267948966,
 									"distance": 30,
@@ -1658,8 +1730,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 827,
-									"top": 428,
+									"left": 823,
+									"top": 419,
 									"height": 13,
 									"alpha": -1.5707963267948966,
 									"distance": 15,
@@ -1680,7 +1752,7 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 793,
+									"left": 788,
 									"top": 469,
 									"height": 13,
 									"alpha": 0.5235987755982988,
@@ -1702,7 +1774,7 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 780,
+									"left": 775,
 									"top": 465,
 									"height": 13,
 									"alpha": 0.7853981633974483,
@@ -1724,8 +1796,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 820,
-									"top": 477,
+									"left": 815,
+									"top": 476,
 									"height": 13,
 									"alpha": -0.5235987755982988,
 									"distance": 25,
@@ -1746,8 +1818,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 803,
-									"top": 380,
+									"left": 799,
+									"top": 364,
 									"height": 13,
 									"alpha": -0.5235987755982988,
 									"distance": 30,
@@ -1767,8 +1839,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 790,
-									"top": 381,
+									"left": 785,
+									"top": 365,
 									"height": 13,
 									"alpha": -0.7853981633974483,
 									"distance": 40,
@@ -1788,8 +1860,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 831,
-									"top": 379,
+									"left": 827,
+									"top": 362,
 									"height": 13,
 									"alpha": 0.5235987755982988,
 									"distance": 25,
@@ -1837,7 +1909,7 @@
 								"$ref": "AAAAAAGaUybI59uxZQU="
 							},
 							"lineStyle": 1,
-							"points": "805:503;822:363",
+							"points": "801:503;817:346",
 							"showVisibility": true,
 							"nameLabel": {
 								"$ref": "AAAAAAGaUyj9H+uKBkU="
@@ -1896,8 +1968,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 1053,
-									"top": 440,
+									"left": 1078,
+									"top": 429,
 									"height": 13,
 									"alpha": 1.5707963267948966,
 									"distance": 15,
@@ -1918,8 +1990,8 @@
 									"visible": null,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 1043,
-									"top": 451,
+									"left": 1068,
+									"top": 440,
 									"height": 13,
 									"alpha": 1.5707963267948966,
 									"distance": 30,
@@ -1940,8 +2012,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 1074,
-									"top": 417,
+									"left": 1097,
+									"top": 406,
 									"height": 13,
 									"alpha": -1.5707963267948966,
 									"distance": 15,
@@ -1962,8 +2034,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 1113,
-									"top": 495,
+									"left": 1150,
+									"top": 491,
 									"height": 13,
 									"alpha": 0.5235987755982988,
 									"distance": 30,
@@ -1984,8 +2056,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 1103,
-									"top": 503,
+									"left": 1140,
+									"top": 500,
 									"height": 13,
 									"alpha": 0.7853981633974483,
 									"distance": 40,
@@ -2006,8 +2078,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 1135,
-									"top": 478,
+									"left": 1171,
+									"top": 473,
 									"height": 13,
 									"alpha": -0.5235987755982988,
 									"distance": 25,
@@ -2028,8 +2100,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 993,
-									"top": 385,
+									"left": 1006,
+									"top": 368,
 									"height": 13,
 									"alpha": -0.5235987755982988,
 									"distance": 30,
@@ -2049,8 +2121,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 986,
-									"top": 396,
+									"left": 1000,
+									"top": 379,
 									"height": 13,
 									"alpha": -0.7853981633974483,
 									"distance": 40,
@@ -2070,8 +2142,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 1009,
-									"top": 362,
+									"left": 1021,
+									"top": 344,
 									"height": 13,
 									"alpha": 0.5235987755982988,
 									"distance": 25,
@@ -2119,7 +2191,7 @@
 								"$ref": "AAAAAAGaUycq0NvbWug="
 							},
 							"lineStyle": 1,
-							"points": "1143:508;985:363",
+							"points": "1180:503;997:346",
 							"showVisibility": true,
 							"nameLabel": {
 								"$ref": "AAAAAAGaUyx04fbn5L0="
@@ -2178,8 +2250,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 530,
-									"top": 223,
+									"left": 526,
+									"top": 213,
 									"height": 13,
 									"alpha": 1.5707963267948966,
 									"distance": 15,
@@ -2200,8 +2272,8 @@
 									"visible": null,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 529,
-									"top": 238,
+									"left": 526,
+									"top": 228,
 									"height": 13,
 									"alpha": 1.5707963267948966,
 									"distance": 30,
@@ -2222,8 +2294,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 531,
-									"top": 194,
+									"left": 527,
+									"top": 183,
 									"height": 13,
 									"alpha": -1.5707963267948966,
 									"distance": 15,
@@ -2243,8 +2315,8 @@
 									},
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 612,
-									"top": 229,
+									"left": 605,
+									"top": 212,
 									"width": 64.6826171875,
 									"height": 13,
 									"alpha": 0.5235987755982988,
@@ -2267,8 +2339,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 641,
-									"top": 242,
+									"left": 634,
+									"top": 226,
 									"height": 13,
 									"alpha": 0.7853981633974483,
 									"distance": 40,
@@ -2288,8 +2360,8 @@
 									},
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 639,
-									"top": 202,
+									"left": 631,
+									"top": 185,
 									"width": 21.68359375,
 									"height": 13,
 									"alpha": -0.5235987755982988,
@@ -2312,7 +2384,7 @@
 									"font": "Arial;13;0",
 									"parentStyle": false,
 									"left": 400,
-									"top": 219,
+									"top": 212,
 									"width": 35.775390625,
 									"height": 13,
 									"alpha": -0.5235987755982988,
@@ -2334,8 +2406,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 418,
-									"top": 232,
+									"left": 420,
+									"top": 226,
 									"height": 13,
 									"alpha": -0.7853981633974483,
 									"distance": 40,
@@ -2354,8 +2426,8 @@
 									},
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 411,
-									"top": 191,
+									"left": 410,
+									"top": 185,
 									"width": 7.22998046875,
 									"height": 13,
 									"alpha": 0.5235987755982988,
@@ -2405,7 +2477,7 @@
 								"$ref": "AAAAAAGaUyaal9uHFfs="
 							},
 							"lineStyle": 1,
-							"points": "671:222;392:209",
+							"points": "663:204;392:204",
 							"showVisibility": true,
 							"nameLabel": {
 								"$ref": "AAAAAAGaUyz/KPiYby4="
@@ -2485,7 +2557,7 @@
 											"parentStyle": true,
 											"left": 149,
 											"top": 359,
-											"width": 223,
+											"width": 245.59423828125,
 											"height": 13,
 											"text": "EventManager"
 										},
@@ -2523,7 +2595,7 @@
 									"parentStyle": true,
 									"left": 144,
 									"top": 352,
-									"width": 233,
+									"width": 255.59423828125,
 									"height": 25,
 									"stereotypeLabel": {
 										"$ref": "AAAAAAGaUzOk0AVqCv8="
@@ -2561,7 +2633,7 @@
 											"parentStyle": true,
 											"left": 149,
 											"top": 382,
-											"width": 223,
+											"width": 245.59423828125,
 											"height": 13,
 											"text": "-eventoCasuale: Random",
 											"horizontalAlignment": 0
@@ -2571,7 +2643,7 @@
 									"parentStyle": true,
 									"left": 144,
 									"top": 377,
-									"width": 233,
+									"width": 255.59423828125,
 									"height": 23
 								},
 								{
@@ -2597,9 +2669,9 @@
 											"parentStyle": true,
 											"left": 149,
 											"top": 405,
-											"width": 223,
+											"width": 245.59423828125,
 											"height": 13,
-											"text": "«<<costruttore>>»+EventManager()",
+											"text": "«costruttore»+EventManager(r: int)",
 											"horizontalAlignment": 0
 										},
 										{
@@ -2615,7 +2687,7 @@
 											"parentStyle": true,
 											"left": 149,
 											"top": 420,
-											"width": 223,
+											"width": 245.59423828125,
 											"height": 13,
 											"text": "+gestioneEvento()",
 											"horizontalAlignment": 0
@@ -2625,7 +2697,7 @@
 									"parentStyle": true,
 									"left": 144,
 									"top": 400,
-									"width": 233,
+									"width": 255.59423828125,
 									"height": 38
 								},
 								{
@@ -2668,7 +2740,7 @@
 							"containerChangeable": true,
 							"left": 144,
 							"top": 352,
-							"width": 232,
+							"width": 254.59423828125,
 							"height": 216,
 							"nameCompartment": {
 								"$ref": "AAAAAAGaUzOk0AVpGsE="
@@ -2714,7 +2786,7 @@
 											},
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": 173,
+											"left": 189,
 											"top": 637,
 											"width": 167,
 											"height": 13,
@@ -2728,7 +2800,7 @@
 											},
 											"font": "Arial;13;1",
 											"parentStyle": true,
-											"left": 173,
+											"left": 189,
 											"top": 652,
 											"width": 167,
 											"height": 13,
@@ -2743,7 +2815,7 @@
 											"visible": false,
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": 112,
+											"left": 144,
 											"top": -272,
 											"width": 73.67724609375,
 											"height": 13,
@@ -2758,7 +2830,7 @@
 											"visible": false,
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": 112,
+											"left": 144,
 											"top": -272,
 											"height": 13,
 											"horizontalAlignment": 1
@@ -2766,7 +2838,7 @@
 									],
 									"font": "Arial;13;0",
 									"parentStyle": true,
-									"left": 168,
+									"left": 184,
 									"top": 632,
 									"width": 177,
 									"height": 38,
@@ -2795,7 +2867,7 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": true,
-									"left": 56,
+									"left": 72,
 									"top": -136,
 									"width": 10,
 									"height": 10
@@ -2812,7 +2884,7 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": true,
-									"left": 56,
+									"left": 72,
 									"top": -136,
 									"width": 99.96533203125,
 									"height": 10
@@ -2829,7 +2901,7 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": true,
-									"left": 56,
+									"left": 72,
 									"top": -136,
 									"width": 10,
 									"height": 10
@@ -2846,7 +2918,7 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": true,
-									"left": 56,
+									"left": 72,
 									"top": -136,
 									"width": 10,
 									"height": 10
@@ -2872,7 +2944,7 @@
 											},
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": 173,
+											"left": 189,
 											"top": 675,
 											"width": 167,
 											"height": 13,
@@ -2890,7 +2962,7 @@
 											},
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": 173,
+											"left": 189,
 											"top": 690,
 											"width": 167,
 											"height": 13,
@@ -2908,7 +2980,7 @@
 											},
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": 173,
+											"left": 189,
 											"top": 705,
 											"width": 167,
 											"height": 13,
@@ -2926,7 +2998,7 @@
 											},
 											"font": "Arial;13;0",
 											"parentStyle": true,
-											"left": 173,
+											"left": 189,
 											"top": 720,
 											"width": 167,
 											"height": 13,
@@ -2936,7 +3008,7 @@
 									],
 									"font": "Arial;13;0",
 									"parentStyle": true,
-									"left": 168,
+									"left": 184,
 									"top": 670,
 									"width": 177,
 									"height": 68
@@ -2945,7 +3017,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"containerChangeable": true,
-							"left": 168,
+							"left": 184,
 							"top": 632,
 							"width": 176,
 							"height": 160,
@@ -2992,7 +3064,7 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 271,
+									"left": 285,
 									"top": 593,
 									"height": 13,
 									"alpha": 1.5707963267948966,
@@ -3014,7 +3086,7 @@
 									"visible": null,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 286,
+									"left": 300,
 									"top": 593,
 									"height": 13,
 									"alpha": 1.5707963267948966,
@@ -3036,7 +3108,7 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 242,
+									"left": 256,
 									"top": 594,
 									"height": 13,
 									"alpha": -1.5707963267948966,
@@ -3058,8 +3130,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 272,
-									"top": 589,
+									"left": 286,
+									"top": 588,
 									"height": 13,
 									"alpha": 0.5235987755982988,
 									"distance": 30,
@@ -3080,8 +3152,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 285,
-									"top": 591,
+									"left": 299,
+									"top": 590,
 									"height": 13,
 									"alpha": 0.7853981633974483,
 									"distance": 40,
@@ -3102,7 +3174,7 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 245,
+									"left": 258,
 									"top": 584,
 									"height": 13,
 									"alpha": -0.5235987755982988,
@@ -3124,8 +3196,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 272,
-									"top": 599,
+									"left": 286,
+									"top": 598,
 									"height": 13,
 									"alpha": -0.5235987755982988,
 									"distance": 30,
@@ -3145,8 +3217,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 285,
-									"top": 597,
+									"left": 299,
+									"top": 596,
 									"height": 13,
 									"alpha": -0.7853981633974483,
 									"distance": 40,
@@ -3166,7 +3238,7 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 244,
+									"left": 259,
 									"top": 603,
 									"height": 13,
 									"alpha": 0.5235987755982988,
@@ -3219,7 +3291,7 @@
 								"$ref": "AAAAAAGaUzOk0AVo9ho="
 							},
 							"lineStyle": 1,
-							"points": "258:569;257:631",
+							"points": "271:569;272:631",
 							"showVisibility": true,
 							"nameLabel": {
 								"$ref": "AAAAAAGaWPj+mDzeAlM="
@@ -3278,7 +3350,7 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 242,
+									"left": 256,
 									"top": 593,
 									"height": 13,
 									"alpha": 1.5707963267948966,
@@ -3300,7 +3372,7 @@
 									"visible": null,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 227,
+									"left": 241,
 									"top": 593,
 									"height": 13,
 									"alpha": 1.5707963267948966,
@@ -3322,7 +3394,7 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 271,
+									"left": 285,
 									"top": 594,
 									"height": 13,
 									"alpha": -1.5707963267948966,
@@ -3344,8 +3416,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 242,
-									"top": 598,
+									"left": 256,
+									"top": 599,
 									"height": 13,
 									"alpha": 0.5235987755982988,
 									"distance": 30,
@@ -3366,8 +3438,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 229,
-									"top": 596,
+									"left": 243,
+									"top": 597,
 									"height": 13,
 									"alpha": 0.7853981633974483,
 									"distance": 40,
@@ -3388,7 +3460,7 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 269,
+									"left": 284,
 									"top": 603,
 									"height": 13,
 									"alpha": -0.5235987755982988,
@@ -3410,8 +3482,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 242,
-									"top": 588,
+									"left": 256,
+									"top": 589,
 									"height": 13,
 									"alpha": -0.5235987755982988,
 									"distance": 30,
@@ -3431,8 +3503,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 229,
-									"top": 590,
+									"left": 243,
+									"top": 591,
 									"height": 13,
 									"alpha": -0.7853981633974483,
 									"distance": 40,
@@ -3452,7 +3524,7 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 270,
+									"left": 283,
 									"top": 584,
 									"height": 13,
 									"alpha": 0.5235987755982988,
@@ -3505,7 +3577,7 @@
 								"$ref": "AAAAAAGaWPjEuDkctPE="
 							},
 							"lineStyle": 1,
-							"points": "257:631;258:569",
+							"points": "272:631;271:569",
 							"showVisibility": true,
 							"nameLabel": {
 								"$ref": "AAAAAAGaWPkeWEKjWKU="
@@ -3544,17 +3616,59 @@
 						},
 						{
 							"_type": "UMLTextView",
-							"_id": "AAAAAAGabMF85afChlE=",
+							"_id": "AAAAAAGacqkaKGw0trg=",
 							"_parent": {
 								"$ref": "AAAAAAFF+qBtyKM79qY="
 							},
 							"font": "Arial;13;0",
 							"parentStyle": false,
-							"left": 1530,
-							"top": 827,
+							"left": 760,
+							"top": 53,
+							"width": 168,
+							"height": 38,
+							"text": "hell nah da finire"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGacs2LQZXwDgY=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 1303,
+							"top": 455,
 							"width": 100,
 							"height": 25,
-							"text": "Text"
+							"text": "per ora finito"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGacs3hwJjicas=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 852,
+							"top": 460,
+							"width": 100,
+							"height": 25,
+							"text": "per ora finito"
+						},
+						{
+							"_type": "UMLTextView",
+							"_id": "AAAAAAGacs4MkJuY+Cg=",
+							"_parent": {
+								"$ref": "AAAAAAFF+qBtyKM79qY="
+							},
+							"font": "Arial;13;0",
+							"parentStyle": false,
+							"left": 16,
+							"top": 440,
+							"width": 100,
+							"height": 38,
+							"text": "hell nah da fare todo"
 						}
 					]
 				},
@@ -3656,7 +3770,7 @@
 								"$ref": "AAAAAAGaUyZ68NtbfRY="
 							},
 							"name": "Flotta",
-							"stereotype": "<<costruttore>>",
+							"stereotype": "costruttore",
 							"parameters": [
 								{
 									"_type": "UMLParameter",
@@ -3762,6 +3876,7 @@
 									"$ref": "AAAAAAGaUyaal9uF66k="
 								},
 								"visibility": "private",
+								"navigable": "navigable",
 								"multiplicity": "1..n"
 							},
 							"end2": {
@@ -3804,6 +3919,15 @@
 							"type": {
 								"$ref": "AAAAAAGaUycqz9vZYzk="
 							}
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGactr6hctfadE=",
+							"_parent": {
+								"$ref": "AAAAAAGaUyaal9uF66k="
+							},
+							"name": "vita",
+							"type": "int"
 						}
 					],
 					"operations": [
@@ -3814,7 +3938,7 @@
 								"$ref": "AAAAAAGaUyaal9uF66k="
 							},
 							"name": "Astronave",
-							"stereotype": "<<costruttore>>"
+							"stereotype": "costruttore"
 						},
 						{
 							"_type": "UMLOperation",
@@ -3830,7 +3954,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGaUyaal9uF66k="
 							},
-							"name": "remooveMembro"
+							"name": "removeMembro"
 						},
 						{
 							"_type": "UMLOperation",
@@ -3846,7 +3970,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGaUyaal9uF66k="
 							},
-							"name": "remooveModulo"
+							"name": "removeModulo"
 						},
 						{
 							"_type": "UMLOperation",
@@ -3895,6 +4019,22 @@
 								"$ref": "AAAAAAGaUyaal9uF66k="
 							},
 							"name": "setEquipaggio"
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGactOdr60L5IU=",
+							"_parent": {
+								"$ref": "AAAAAAGaUyaal9uF66k="
+							},
+							"name": "gestisciAsteroidi"
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGactRDN7FQ1PE=",
+							"_parent": {
+								"$ref": "AAAAAAGaUyaal9uF66k="
+							},
+							"name": "gestisciRiparazioni"
 						}
 					]
 				},
@@ -3986,7 +4126,7 @@
 								"$ref": "AAAAAAGaUybI59uv+Zw="
 							},
 							"name": "MembroEquipaggio",
-							"stereotype": "<<costruttore>>",
+							"stereotype": "costruttore",
 							"parameters": [
 								{
 									"_type": "UMLParameter",
@@ -4132,6 +4272,22 @@
 								"$ref": "AAAAAAGaUybI59uv+Zw="
 							},
 							"name": "Operation8"
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGactPrT66nEEc=",
+							"_parent": {
+								"$ref": "AAAAAAGaUybI59uv+Zw="
+							},
+							"name": "gestisciAlieniABordo"
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGactQXv6+AjeY=",
+							"_parent": {
+								"$ref": "AAAAAAGaUybI59uv+Zw="
+							},
+							"name": "gestisciCura"
 						}
 					]
 				},
@@ -4236,7 +4392,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGaUycqz9vZYzk="
 							},
-							"name": "statoIntegrita",
+							"name": "nome",
 							"visibility": "private",
 							"type": "String"
 						},
@@ -4246,7 +4402,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGaUycqz9vZYzk="
 							},
-							"name": "stato",
+							"name": "statoIntegrita",
 							"visibility": "private",
 							"type": "boolean"
 						}
@@ -4259,7 +4415,7 @@
 								"$ref": "AAAAAAGaUycqz9vZYzk="
 							},
 							"name": "Modulo",
-							"stereotype": "<<costruttore>>",
+							"stereotype": "costruttore",
 							"parameters": [
 								{
 									"_type": "UMLParameter",
@@ -4267,18 +4423,19 @@
 									"_parent": {
 										"$ref": "AAAAAAGaWOGInODcVgk="
 									},
+									"name": "nome",
+									"type": "String"
+								},
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGacsWUPYsf43g=",
+									"_parent": {
+										"$ref": "AAAAAAGaWOGInODcVgk="
+									},
 									"name": "statoIntegrita",
-									"type": ""
+									"type": "boolean"
 								}
 							]
-						},
-						{
-							"_type": "UMLOperation",
-							"_id": "AAAAAAGaWOUnIQkrZbc=",
-							"_parent": {
-								"$ref": "AAAAAAGaUycqz9vZYzk="
-							},
-							"name": "changeStato"
 						},
 						{
 							"_type": "UMLOperation",
@@ -4302,7 +4459,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGaUycqz9vZYzk="
 							},
-							"name": "getStato"
+							"name": "getNome"
 						},
 						{
 							"_type": "UMLOperation",
@@ -4310,7 +4467,7 @@
 							"_parent": {
 								"$ref": "AAAAAAGaUycqz9vZYzk="
 							},
-							"name": "setStato"
+							"name": "setNome"
 						}
 					]
 				},
@@ -4371,7 +4528,18 @@
 								"$ref": "AAAAAAGaUzOkzwVmt38="
 							},
 							"name": "EventManager",
-							"stereotype": "<<costruttore>>"
+							"stereotype": "costruttore",
+							"parameters": [
+								{
+									"_type": "UMLParameter",
+									"_id": "AAAAAAGacrf0XXF+CSU=",
+									"_parent": {
+										"$ref": "AAAAAAGaWPmVUUS4weQ="
+									},
+									"name": "r",
+									"type": "int"
+								}
+							]
 						},
 						{
 							"_type": "UMLOperation",
@@ -4415,8 +4583,7 @@
 								},
 								"reference": {
 									"$ref": "AAAAAAGaUzOkzwVmt38="
-								},
-								"navigable": "navigable"
+								}
 							}
 						}
 					],
