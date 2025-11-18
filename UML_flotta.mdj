@@ -161,6 +161,42 @@
 											"height": 13,
 											"text": "-ArrayList astronavi: Astronave",
 											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "AAAAAAGals1KHxjjQog=",
+											"_parent": {
+												"$ref": "AAAAAAGaUyZ68dtjYrE="
+											},
+											"model": {
+												"$ref": "AAAAAAGals1J+Bjguzs="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 157,
+											"top": 172,
+											"width": 229.7060546875,
+											"height": 13,
+											"text": "-astr: Random",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLAttributeView",
+											"_id": "AAAAAAGalt6UpR/sV5Y=",
+											"_parent": {
+												"$ref": "AAAAAAGaUyZ68dtjYrE="
+											},
+											"model": {
+												"$ref": "AAAAAAGalt6Uih/pttg="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 157,
+											"top": 187,
+											"width": 229.7060546875,
+											"height": 13,
+											"text": "-astronaveRandom: Astronave",
+											"horizontalAlignment": 0
 										}
 									],
 									"font": "Arial;13;0",
@@ -168,7 +204,7 @@
 									"left": 152,
 									"top": 137,
 									"width": 239.7060546875,
-									"height": 38
+									"height": 68
 								},
 								{
 									"_type": "UMLOperationCompartmentView",
@@ -192,7 +228,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 157,
-											"top": 180,
+											"top": 210,
 											"width": 229.7060546875,
 											"height": 13,
 											"text": "«costruttore»+Flotta(nome: String)",
@@ -210,7 +246,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 157,
-											"top": 195,
+											"top": 225,
 											"width": 229.7060546875,
 											"height": 13,
 											"text": "+addAstronave()",
@@ -228,7 +264,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 157,
-											"top": 210,
+											"top": 240,
 											"width": 229.7060546875,
 											"height": 13,
 											"text": "+remooveAstronave()",
@@ -246,7 +282,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 157,
-											"top": 225,
+											"top": 255,
 											"width": 229.7060546875,
 											"height": 13,
 											"text": "+getNome()",
@@ -264,7 +300,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 157,
-											"top": 240,
+											"top": 270,
 											"width": 229.7060546875,
 											"height": 13,
 											"text": "+setNome()",
@@ -274,7 +310,7 @@
 									"font": "Arial;13;0",
 									"parentStyle": true,
 									"left": 152,
-									"top": 175,
+									"top": 205,
 									"width": 239.7060546875,
 									"height": 83
 								},
@@ -366,7 +402,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 240,
-											"top": -320,
+											"top": -336,
 											"height": 13
 										},
 										{
@@ -378,7 +414,7 @@
 											"font": "Arial;13;1",
 											"parentStyle": true,
 											"left": 669,
-											"top": 71,
+											"top": 63,
 											"width": 325.0859375,
 											"height": 13,
 											"text": "Astronave"
@@ -393,7 +429,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 240,
-											"top": -320,
+											"top": -336,
 											"width": 73.67724609375,
 											"height": 13,
 											"text": "(from Model)"
@@ -408,7 +444,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 240,
-											"top": -320,
+											"top": -336,
 											"height": 13,
 											"horizontalAlignment": 1
 										}
@@ -416,7 +452,7 @@
 									"font": "Arial;13;0",
 									"parentStyle": true,
 									"left": 664,
-									"top": 64,
+									"top": 56,
 									"width": 335.0859375,
 									"height": 25,
 									"stereotypeLabel": {
@@ -454,7 +490,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 669,
-											"top": 94,
+											"top": 86,
 											"width": 325.0859375,
 											"height": 13,
 											"text": "-ArrayList equipaggio: MembroEquipaggio",
@@ -472,7 +508,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 669,
-											"top": 109,
+											"top": 101,
 											"width": 325.0859375,
 											"height": 13,
 											"text": "-ArrayList moduli: Modulo",
@@ -490,7 +526,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 669,
-											"top": 124,
+											"top": 116,
 											"width": 325.0859375,
 											"height": 13,
 											"text": "+vita: int",
@@ -500,7 +536,7 @@
 									"font": "Arial;13;0",
 									"parentStyle": true,
 									"left": 664,
-									"top": 89,
+									"top": 81,
 									"width": 335.0859375,
 									"height": 53
 								},
@@ -526,7 +562,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 669,
-											"top": 147,
+											"top": 139,
 											"width": 325.0859375,
 											"height": 13,
 											"text": "«costruttore»+Astronave()",
@@ -544,7 +580,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 669,
-											"top": 162,
+											"top": 154,
 											"width": 325.0859375,
 											"height": 13,
 											"text": "+addMembro()",
@@ -562,7 +598,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 669,
-											"top": 177,
+											"top": 169,
 											"width": 325.0859375,
 											"height": 13,
 											"text": "+removeMembro()",
@@ -580,7 +616,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 669,
-											"top": 192,
+											"top": 184,
 											"width": 325.0859375,
 											"height": 13,
 											"text": "+addModulo()",
@@ -598,7 +634,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 669,
-											"top": 207,
+											"top": 199,
 											"width": 325.0859375,
 											"height": 13,
 											"text": "+removeModulo()",
@@ -616,7 +652,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 669,
-											"top": 222,
+											"top": 214,
 											"width": 325.0859375,
 											"height": 13,
 											"text": "+getNumEquipaggio()",
@@ -634,7 +670,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 669,
-											"top": 237,
+											"top": 229,
 											"width": 325.0859375,
 											"height": 13,
 											"text": "+getModuli()",
@@ -652,7 +688,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 669,
-											"top": 252,
+											"top": 244,
 											"width": 325.0859375,
 											"height": 13,
 											"text": "+getNumModuli()",
@@ -670,7 +706,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 669,
-											"top": 267,
+											"top": 259,
 											"width": 325.0859375,
 											"height": 13,
 											"text": "+getEquipaggio()",
@@ -688,7 +724,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 669,
-											"top": 282,
+											"top": 274,
 											"width": 325.0859375,
 											"height": 13,
 											"text": "+setModuli()",
@@ -706,7 +742,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 669,
-											"top": 297,
+											"top": 289,
 											"width": 325.0859375,
 											"height": 13,
 											"text": "+setEquipaggio()",
@@ -724,7 +760,7 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 669,
-											"top": 312,
+											"top": 304,
 											"width": 325.0859375,
 											"height": 13,
 											"text": "+gestisciAsteroidi()",
@@ -742,19 +778,73 @@
 											"font": "Arial;13;0",
 											"parentStyle": true,
 											"left": 669,
-											"top": 327,
+											"top": 319,
 											"width": 325.0859375,
 											"height": 13,
 											"text": "+gestisciRiparazioni()",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAGacuj2evjpeV8=",
+											"_parent": {
+												"$ref": "AAAAAAGaUyaamNuOfDg="
+											},
+											"model": {
+												"$ref": "AAAAAAGacuj2WfjmDsU="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 669,
+											"top": 334,
+											"width": 325.0859375,
+											"height": 13,
+											"text": "+getVita()",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAGacuj+jvmFvzM=",
+											"_parent": {
+												"$ref": "AAAAAAGaUyaamNuOfDg="
+											},
+											"model": {
+												"$ref": "AAAAAAGacuj+gPmCk6Y="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 669,
+											"top": 349,
+											"width": 325.0859375,
+											"height": 13,
+											"text": "+setVita()",
+											"horizontalAlignment": 0
+										},
+										{
+											"_type": "UMLOperationView",
+											"_id": "AAAAAAGalt3nGRr5URs=",
+											"_parent": {
+												"$ref": "AAAAAAGaUyaamNuOfDg="
+											},
+											"model": {
+												"$ref": "AAAAAAGalt3m8hr29lw="
+											},
+											"font": "Arial;13;0",
+											"parentStyle": true,
+											"left": 669,
+											"top": 364,
+											"width": 325.0859375,
+											"height": 13,
+											"text": "+impattoMetoeoriteAstonave()",
 											"horizontalAlignment": 0
 										}
 									],
 									"font": "Arial;13;0",
 									"parentStyle": true,
 									"left": 664,
-									"top": 142,
+									"top": 134,
 									"width": 335.0859375,
-									"height": 203
+									"height": 248
 								},
 								{
 									"_type": "UMLReceptionCompartmentView",
@@ -769,7 +859,7 @@
 									"font": "Arial;13;0",
 									"parentStyle": true,
 									"left": 120,
-									"top": -160,
+									"top": -168,
 									"width": 92.01806640625,
 									"height": 10
 								},
@@ -786,7 +876,7 @@
 									"font": "Arial;13;0",
 									"parentStyle": true,
 									"left": 120,
-									"top": -160,
+									"top": -168,
 									"width": 10,
 									"height": 10
 								}
@@ -795,9 +885,9 @@
 							"parentStyle": false,
 							"containerChangeable": true,
 							"left": 664,
-							"top": 64,
+							"top": 56,
 							"width": 334.0859375,
-							"height": 281,
+							"height": 326,
 							"nameCompartment": {
 								"$ref": "AAAAAAGaUyaal9uID8E="
 							},
@@ -1686,8 +1776,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 794,
-									"top": 416,
+									"left": 792,
+									"top": 435,
 									"height": 13,
 									"alpha": 1.5707963267948966,
 									"distance": 15,
@@ -1708,8 +1798,8 @@
 									"visible": null,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 779,
-									"top": 414,
+									"left": 777,
+									"top": 433,
 									"height": 13,
 									"alpha": 1.5707963267948966,
 									"distance": 30,
@@ -1730,8 +1820,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 823,
-									"top": 419,
+									"left": 821,
+									"top": 438,
 									"height": 13,
 									"alpha": -1.5707963267948966,
 									"distance": 15,
@@ -1818,8 +1908,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 799,
-									"top": 364,
+									"left": 796,
+									"top": 401,
 									"height": 13,
 									"alpha": -0.5235987755982988,
 									"distance": 30,
@@ -1839,8 +1929,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 785,
-									"top": 365,
+									"left": 782,
+									"top": 402,
 									"height": 13,
 									"alpha": -0.7853981633974483,
 									"distance": 40,
@@ -1860,8 +1950,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 827,
-									"top": 362,
+									"left": 824,
+									"top": 399,
 									"height": 13,
 									"alpha": 0.5235987755982988,
 									"distance": 25,
@@ -1909,7 +1999,7 @@
 								"$ref": "AAAAAAGaUybI59uxZQU="
 							},
 							"lineStyle": 1,
-							"points": "801:503;817:346",
+							"points": "801:503;814:383",
 							"showVisibility": true,
 							"nameLabel": {
 								"$ref": "AAAAAAGaUyj9H+uKBkU="
@@ -1968,8 +2058,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 1078,
-									"top": 429,
+									"left": 1077,
+									"top": 435,
 									"height": 13,
 									"alpha": 1.5707963267948966,
 									"distance": 15,
@@ -1991,7 +2081,7 @@
 									"font": "Arial;13;0",
 									"parentStyle": false,
 									"left": 1068,
-									"top": 440,
+									"top": 447,
 									"height": 13,
 									"alpha": 1.5707963267948966,
 									"distance": 30,
@@ -2012,8 +2102,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 1097,
-									"top": 406,
+									"left": 1096,
+									"top": 412,
 									"height": 13,
 									"alpha": -1.5707963267948966,
 									"distance": 15,
@@ -2034,8 +2124,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 1150,
-									"top": 491,
+									"left": 1145,
+									"top": 492,
 									"height": 13,
 									"alpha": 0.5235987755982988,
 									"distance": 30,
@@ -2056,7 +2146,7 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 1140,
+									"left": 1135,
 									"top": 500,
 									"height": 13,
 									"alpha": 0.7853981633974483,
@@ -2078,7 +2168,7 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 1171,
+									"left": 1166,
 									"top": 473,
 									"height": 13,
 									"alpha": -0.5235987755982988,
@@ -2100,8 +2190,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 1006,
-									"top": 368,
+									"left": 1009,
+									"top": 380,
 									"height": 13,
 									"alpha": -0.5235987755982988,
 									"distance": 30,
@@ -2121,8 +2211,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 1000,
-									"top": 379,
+									"left": 1002,
+									"top": 391,
 									"height": 13,
 									"alpha": -0.7853981633974483,
 									"distance": 40,
@@ -2142,8 +2232,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 1021,
-									"top": 344,
+									"left": 1023,
+									"top": 356,
 									"height": 13,
 									"alpha": 0.5235987755982988,
 									"distance": 25,
@@ -2191,7 +2281,7 @@
 								"$ref": "AAAAAAGaUycq0NvbWug="
 							},
 							"lineStyle": 1,
-							"points": "1180:503;997:346",
+							"points": "1175:503;999:358",
 							"showVisibility": true,
 							"nameLabel": {
 								"$ref": "AAAAAAGaUyx04fbn5L0="
@@ -2251,7 +2341,7 @@
 									"font": "Arial;13;0",
 									"parentStyle": false,
 									"left": 526,
-									"top": 213,
+									"top": 219,
 									"height": 13,
 									"alpha": 1.5707963267948966,
 									"distance": 15,
@@ -2273,7 +2363,7 @@
 									"font": "Arial;13;0",
 									"parentStyle": false,
 									"left": 526,
-									"top": 228,
+									"top": 234,
 									"height": 13,
 									"alpha": 1.5707963267948966,
 									"distance": 30,
@@ -2295,7 +2385,7 @@
 									"font": "Arial;13;0",
 									"parentStyle": false,
 									"left": 527,
-									"top": 183,
+									"top": 190,
 									"height": 13,
 									"alpha": -1.5707963267948966,
 									"distance": 15,
@@ -2315,8 +2405,8 @@
 									},
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 605,
-									"top": 212,
+									"left": 604,
+									"top": 223,
 									"width": 64.6826171875,
 									"height": 13,
 									"alpha": 0.5235987755982988,
@@ -2339,8 +2429,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 634,
-									"top": 226,
+									"left": 633,
+									"top": 236,
 									"height": 13,
 									"alpha": 0.7853981633974483,
 									"distance": 40,
@@ -2361,7 +2451,7 @@
 									"font": "Arial;13;0",
 									"parentStyle": false,
 									"left": 631,
-									"top": 185,
+									"top": 195,
 									"width": 21.68359375,
 									"height": 13,
 									"alpha": -0.5235987755982988,
@@ -2384,7 +2474,7 @@
 									"font": "Arial;13;0",
 									"parentStyle": false,
 									"left": 400,
-									"top": 212,
+									"top": 216,
 									"width": 35.775390625,
 									"height": 13,
 									"alpha": -0.5235987755982988,
@@ -2406,8 +2496,8 @@
 									"visible": false,
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 420,
-									"top": 226,
+									"left": 419,
+									"top": 230,
 									"height": 13,
 									"alpha": -0.7853981633974483,
 									"distance": 40,
@@ -2426,8 +2516,8 @@
 									},
 									"font": "Arial;13;0",
 									"parentStyle": false,
-									"left": 410,
-									"top": 185,
+									"left": 411,
+									"top": 189,
 									"width": 7.22998046875,
 									"height": 13,
 									"alpha": 0.5235987755982988,
@@ -2477,7 +2567,7 @@
 								"$ref": "AAAAAAGaUyaal9uHFfs="
 							},
 							"lineStyle": 1,
-							"points": "663:204;392:204",
+							"points": "663:215;392:207",
 							"showVisibility": true,
 							"nameLabel": {
 								"$ref": "AAAAAAGaUyz/KPiYby4="
@@ -3623,7 +3713,7 @@
 							"font": "Arial;13;0",
 							"parentStyle": false,
 							"left": 760,
-							"top": 53,
+							"top": 24,
 							"width": 168,
 							"height": 38,
 							"text": "hell nah da finire"
@@ -3756,6 +3846,28 @@
 								"$ref": "AAAAAAGaUyZ68NtbfRY="
 							},
 							"name": "ArrayList astronavi",
+							"visibility": "private",
+							"type": {
+								"$ref": "AAAAAAGaUyaal9uF66k="
+							}
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGals1J+Bjguzs=",
+							"_parent": {
+								"$ref": "AAAAAAGaUyZ68NtbfRY="
+							},
+							"name": "astr",
+							"visibility": "private",
+							"type": "Random"
+						},
+						{
+							"_type": "UMLAttribute",
+							"_id": "AAAAAAGalt6Uih/pttg=",
+							"_parent": {
+								"$ref": "AAAAAAGaUyZ68NtbfRY="
+							},
+							"name": "astronaveRandom",
 							"visibility": "private",
 							"type": {
 								"$ref": "AAAAAAGaUyaal9uF66k="
@@ -4035,6 +4147,30 @@
 								"$ref": "AAAAAAGaUyaal9uF66k="
 							},
 							"name": "gestisciRiparazioni"
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGacuj2WfjmDsU=",
+							"_parent": {
+								"$ref": "AAAAAAGaUyaal9uF66k="
+							},
+							"name": "getVita"
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGacuj+gPmCk6Y=",
+							"_parent": {
+								"$ref": "AAAAAAGaUyaal9uF66k="
+							},
+							"name": "setVita"
+						},
+						{
+							"_type": "UMLOperation",
+							"_id": "AAAAAAGalt3m8hr29lw=",
+							"_parent": {
+								"$ref": "AAAAAAGaUyaal9uF66k="
+							},
+							"name": "impattoMetoeoriteAstonave"
 						}
 					]
 				},
